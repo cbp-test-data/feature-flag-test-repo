@@ -4,7 +4,7 @@ kind: target-group
 
 name: developers
 
-description: 
+description: ""
 
 conditions:
   allOf:
